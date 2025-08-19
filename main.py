@@ -8,7 +8,7 @@ load_dotenv()
 
 MY_EMAIL = os.environ['MY_EMAIL']
 PASSWORD = os.environ['PASSWORD']
-url = "https://appbrewery.github.io/instant_pot/"
+url = "https://www.amazon.com/dp/B075CYMYK6?psc=1&ref_=cm_sw_r_cp_ud_ct_FM9M699VKHTT47YD50Q6"
 headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
 response = requests.get(url=url, headers=headers)
 web_page = response.text
